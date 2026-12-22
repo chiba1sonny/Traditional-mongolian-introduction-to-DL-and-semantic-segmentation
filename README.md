@@ -1,7 +1,10 @@
-# Brief introduction to DL and semantic segmentation in traditional mongolian script
+# Deep learning and semantic segmentation
 
-A brief intoduction to deep learning and semantic segmentation in traditional mongolian script.
+An introduction in traditional Mongolian script.
 
-There are PDF and Powerpoint slides.
+| Format | Best for |
+| --- | --- |
+| [PDF](PDF/Udam_1219.pdf) | Reading or sharing the slides with their original layout |
+| [PowerPoint](Slides/Udam_1219.pptx) | Editing the slides or presenting from PowerPoint |
 
-Viewing slides needs to download Zcode(Z Mongol Code):https://install.zcodetech.com/
+For the PowerPoint version, install [Z Mongol Code](https://install.zcodetech.com/) to display the script. If characters appear disconnected or the layout shifts, compare the slide with the PDF.
